@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعوة مناقشة توسّم</title>
+<meta name="claude:search" content="An Arabic invitation page on a dark starry background. The visitor opens a mysterious black box; lines with two gold stars rise out of it and the time and place appear as answers to the questions where and when. Also called an e-invite or event invitation card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b181b;--ink:#efe6d4;--dim:#9db0a9;--mint:#8fe3b9;--green:#127a5e;--gold:#e8b04b;--card:#11242a;--line:#23413f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic","Lato",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.sky{position:fixed;inset:0;z-index:-1;background:
+radial-gradient(1px 1px at 12% 18%,#cfe9dc 50%,transparent),radial-gradient(1px 1px at 33% 72%,#cfe9dc 50%,transparent),radial-gradient(1.5px 1.5px at 58% 12%,#e8b04b 50%,transparent),radial-gradient(1px 1px at 78% 44%,#cfe9dc 50%,transparent),radial-gradient(1px 1px at 88% 82%,#cfe9dc 50%,transparent),radial-gradient(1px 1px at 22% 90%,#cfe9dc 50%,transparent),radial-gradient(1.5px 1.5px at 6% 55%,#8fe3b9 50%,transparent),radial-gradient(1px 1px at 47% 38%,#cfe9dc 50%,transparent),radial-gradient(1px 1px at 69% 64%,#cfe9dc 50%,transparent),radial-gradient(1px 1px at 93% 8%,#cfe9dc 50%,transparent),radial-gradient(900px 600px at 50% 40%,#12302c 0%,transparent 70%),var(--bg);background-size:420px 420px,380px 380px,520px 520px,300px 300px,460px 460px,350px 350px,610px 610px,270px 270px,330px 330px,490px 490px,100% 100%,100% 100%}
+.en{font-family:"Lato",sans-serif;direction:ltr;unicode-bidi:isolate}
+button{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky"></div>
+
+<style>
+main{max-width:1100px;margin:auto;padding:28px 20px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;align-items:center;min-height:100vh}
+header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header img{height:78px;width:auto}
+header p{margin:0;color:var(--dim);font-size:14px;text-align:start}
+.intro h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;margin:0 0 14px;font-weight:700}
+.intro .sub{color:var(--mint);margin:0 0 6px;font-size:19px}
+.intro .proj{margin:0 0 22px;color:var(--dim)}
+.intro .proj b{color:var(--ink);font-weight:500}
+.ask{color:var(--dim);margin:0 0 18px;max-width:34em}
+#open{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);font-weight:700;cursor:pointer}
+#open:hover{background:var(--gold);color:var(--bg)}
+#open:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.done #open{display:none}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr);align-items:start}.stage{order:-1}header{order:-2}}
+</style>
+<main id="m">
+  <header>
+    <img src="logo.svg" alt="شعار توسّم Tawassum">
+    <p>قسم الذكاء الاصطناعي وعلوم البيانات · جامعة طيبة</p>
+  </header>
+
+  <section class="intro">
+    <h1>في داخل هذا الصندوق شيء ما</h1>
+    <p class="proj">نعرف ماذا يقرّر، ولا نعرف <b>أين</b> ولا <b>متى</b>.</p>
+    <p class="ask">افتحه، وستعرف أين ومتى نلتقي.</p>
+    <button id="open" type="button">افتح الصندوق الأسود</button>
+  </section>
+
+  <style>
+  .stage{position:relative;display:grid;place-items:center}
+  .stage svg{width:min(100%,440px);height:auto;overflow:visible;cursor:pointer}
+  #lid{transition:transform 1.1s cubic-bezier(.3,1.4,.5,1);transform-box:view-box;transform-origin:290px 215px}
+  .done #lid{transform:translate(70px,62px) rotate(32deg)}
+  #q{transition:opacity .4s}.done #q{opacity:0}
+  .f{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s ease .6s}
+  .jt,.dt{opacity:0;transition:opacity .7s 1.6s}.done .jt{opacity:1}.done .dt{opacity:.55}
+  .done .f{stroke-dashoffset:0}
+  .st{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.2);transition:opacity .6s 1.5s,transform .8s cubic-bezier(.3,1.6,.5,1) 1.5s}
+  .done .st{opacity:1;transform:none}
+  .glow{opacity:0;transition:opacity 1s 1.4s}.done .glow{opacity:1}
+  .hint{position:absolute;bottom:0;color:var(--gold);font-size:18px;font-weight:700;transition:opacity .4s;animation:pulse 1.8s ease-in-out infinite;pointer-events:none}
+  @keyframes pulse{50%{opacity:.45}}.done .hint{opacity:0;animation:none}
+  @keyframes bob{50%{transform:translateY(-6px)}}
+  .stage:not(.x) #box{animation:bob 3.2s ease-in-out infinite}
+  </style>
+  <section class="stage" id="stage">
+    <svg viewBox="40 20 340 380" role="img" aria-label="صندوق أسود يخرج منه رسم بنجمتين">
+      <defs><radialGradient id="g"><stop offset="0" stop-color="#8FE3B9" stop-opacity=".85"/><stop offset=".4" stop-color="#8FE3B9" stop-opacity=".32"/><stop offset="1" stop-color="#8FE3B9" stop-opacity="0"/></radialGradient></defs>
+      <g id="box">
+        <polygon points="200,170 290,215 200,260 110,215" fill="#050d0f" stroke="#8fe3b9" stroke-width="2"/>
+        <g class="hand" transform="translate(50 -2) scale(1.25)">
+          <circle class="glow" cx="92.1" cy="62.8" r="30" fill="url(#g)"/><circle class="glow" cx="120" cy="53" r="18" fill="url(#g)"/>
+          <path class="f" pathLength="1" d=" M120 179.2 L95.4 161.2 L80.6 144.8 L70.8 130 L64.2 118.6 M120 179.2 L102 116.1 L97 91.5 L93.8 75.9 L92.1 62.8 M120 179.2 L120 110.4 L120 84.1 L120 66.9 L120 53 M120 179.2 L136.4 113.6 L141.3 89 L144.6 74.3 L147.1 62.8 M120 179.2 L151.2 121.8 L159.4 103.8 L164.3 92.3 L167.6 82.5 M95.4 161.2 L102 116.1 L120 110.4 L136.4 113.6 L151.2 121.8"/>
+          <path class="jt" d="M115.4 179.2 a4.6 4.6 0 1 0 9.2 0 a4.6 4.6 0 1 0 -9.2 0 M92.4 161.2 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M77.6 144.8 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M67.8 130 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M60.6 118.6 a3.6 3.6 0 1 0 7.2 0 a3.6 3.6 0 1 0 -7.2 0 M99 116.1 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M94 91.5 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M90.8 75.9 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M117 110.4 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M117 84.1 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M117 66.9 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M133.4 113.6 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M138.3 89 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M141.6 74.3 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M143.5 62.8 a3.6 3.6 0 1 0 7.2 0 a3.6 3.6 0 1 0 -7.2 0 M148.2 121.8 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M156.4 103.8 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M161.3 92.3 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 M164 82.5 a3.6 3.6 0 1 0 7.2 0 a3.6 3.6 0 1 0 -7.2 0 " fill="#EFE6D4"/>
+          <path class="dt" d="M56.6 70 a1.4 1.4 0 1 0 2.8 0 a1.4 1.4 0 1 0 -2.8 0 M174.4 92 a1.6 1.6 0 1 0 3.2 0 a1.6 1.6 0 1 0 -3.2 0 M62.7 176 a1.3 1.3 0 1 0 2.6 0 a1.3 1.3 0 1 0 -2.6 0 M180.6 160 a1.4 1.4 0 1 0 2.8 0 a1.4 1.4 0 1 0 -2.8 0 M148.8 38 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 M46.9 124 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 M194.8 128 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 " fill="#EFE6D4"/>
+          <path class="st" d="M92.1 47.8 L95.4 59.5 L107.1 62.8 L95.4 66.1 L92.1 77.8 L88.8 66.1 L77.1 62.8 L88.8 59.5 Z M120 44 L122 51 L129 53 L122 54.9 L120 62 L118 54.9 L111 53 L118 51 Z " fill="#E8B04B"/>
+        </g>
+        <polygon points="110,215 200,260 200,360 110,315" fill="#0f2226" stroke="#8fe3b9" stroke-width="2"/>
+        <polygon points="200,260 290,215 290,315 200,360" fill="#0a1a1d" stroke="#8fe3b9" stroke-width="2"/>
+        <g id="lid">
+          <polygon points="200,162 290,207 200,252 110,207" fill="#1a3a36" stroke="#8fe3b9" stroke-width="2"/>
+          <polygon points="110,207 200,252 290,207 290,215 200,260 110,215" fill="#12302c" stroke="#8fe3b9" stroke-width="1.5"/>
+        </g>
+        <text id="q" x="200" y="325" text-anchor="middle" fill="#e8b04b" font-size="54" font-family="Lato" font-weight="700">?</text>
+      </g>
+    </svg>
+    <span class="hint">افتح الصندوق</span>
+  </section>
+
+  <style>
+  .ans{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;opacity:0;transform:translateY(18px);transition:opacity .8s 2s,transform .8s 2s;visibility:hidden}
+  .done .ans{opacity:1;transform:none;visibility:visible}
+  .msg{grid-column:1/-1;text-align:center;padding:6px 0 4px}.msg p{margin:0}.msg .l1{font-size:clamp(20px,2.6vw,26px);font-weight:500;line-height:1.5}.msg .l2{color:var(--gold);font-size:clamp(18px,2.2vw,22px);font-weight:700;margin-top:8px}
+  .c{background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+  .c .k{display:flex;align-items:baseline;gap:10px;color:var(--gold);font-weight:700;font-size:22px;margin:0 0 8px}
+  .c .k span{color:var(--dim);font-weight:400;font-size:15px}
+  .c .v{font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1.3;margin:0}
+  .c .d{color:var(--dim);margin:6px 0 0}
+  .foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;border-top:1px solid var(--line);padding-top:20px}
+  .foot{align-items:end}.team .h{margin:0 0 8px;color:var(--gold);font-weight:700;font-size:15px}
+  .team ul{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;direction:rtl}
+  .team li{padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--ink);direction:ltr}
+  .team .sup{margin:0;font-size:17px;font-weight:500}
+  #copy{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--mint);background:transparent;color:var(--mint);cursor:pointer}
+  #copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  @media(max-width:600px){.ans{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <section class="ans" id="ans" aria-live="polite">
+    <div class="msg">
+      <p class="l1">لأنكم جزء من أيامنا الجميلة، نودّ أن نشارككم فرحةً انتظرناها كثيرًا</p>
+      <p class="l2">ندعوكم لحضور مناقشة مشروع تخرّجنا</p>
+    </div>
+    <div class="c">
+      <p class="k">أين؟ <span class="en">Where?</span></p>
+      <p class="v">قاعة 208</p>
+      <p class="d">مبنى إدارة الأعمال</p>
+    </div>
+    <div class="c">
+      <p class="k">متى؟ <span class="en">When?</span></p>
+      <p class="v">الخميس 17 ديسمبر 2026</p>
+      <p class="d">من الساعة <span class="en">10:00</span> إلى <span class="en">10:50</span> صباحًا</p>
+    </div>
+    <div class="foot">
+      <div class="team">
+        <p class="h">فريق توسّم</p>
+        <ul class="en">
+          <li>Amani Alharbi</li><li>Ghaida Altarjami</li><li>Janan Alharbi</li><li>Manar Alaoufi</li><li>Reem Muyidi</li><li>Ruba Aljohani</li><li>Sarah Almutairi</li>
+        </ul>
+        <p class="h">إشراف</p>
+        <p class="sup">د. إيمان الجهني</p>
+      </div>
+      <button id="copy" type="button">نسخ تفاصيل الموعد</button>
+    </div>
+  </section>
+</main>
+
+<script>
+{
+  const m=document.getElementById('m'),st=document.getElementById('stage');
+  let t;
+  const open=()=>{clearTimeout(t);st.classList.add('x');m.classList.add('done')};
+  document.getElementById('open').addEventListener('click',open);
+  st.addEventListener('click',open);
+  const b=document.getElementById('copy');
+  b.addEventListener('click',async()=>{
+    const s='دعوة لحضور مناقشة مشروع التخرج: توسّم\nالمكان: قاعة 208، مبنى إدارة الأعمال\nالموعد: الخميس 17 ديسمبر 2026، من 10:00 إلى 10:50 صباحًا';
+    try{await navigator.clipboard.writeText(s);b.textContent='تم النسخ'}catch(e){b.textContent='تعذّر النسخ'}
+    setTimeout(()=>b.textContent='نسخ تفاصيل الموعد',2000);
+  });
+}
+</script>
+</body>
+</html>
